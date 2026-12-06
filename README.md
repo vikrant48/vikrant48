@@ -61,9 +61,14 @@
 ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white)
 
 ---
----
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-Billion%20User%20Academy-%2300C853.svg?style=for-the-badge&logo=render&logoColor=white)](https://billion-user-academy.onrender.com/)
----
+## 🌍 Live Apps:
+
+[![Billion User Academy](https://img.shields.io/badge/Billion%20User%20Academy-Live%20Demo-%2300C853.svg?style=for-the-badge&logo=render&logoColor=white)](https://billion-user-academy.onrender.com/)
+[![CareSync](https://img.shields.io/badge/CareSync-Live%20Demo-%2300C853.svg?style=for-the-badge&logo=vercel&logoColor=white)](https://caresync-vikrant.vercel.app/)
+[![CogniDocs](https://img.shields.io/badge/CogniDocs-Live%20Demo-%23FFD21E.svg?style=for-the-badge&logo=huggingface&logoColor=black)](https://vikrant25-pdf-rag-pipeline.hf.space/)
+[![VIDEOMELA](https://img.shields.io/badge/VIDEOMELA-Live%20Demo-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white)](https://video-mela.vercel.app/)
+
+----
 # 🚀 Featured Projects:
 
 ### 🩺 [CareSync – Healthcare Management System](https://github.com/vikrant48/CareSync)
