@@ -61,7 +61,9 @@
 ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white)
 
 ---
-
+---
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Billion%20User%20Academy-%2300C853.svg?style=for-the-badge&logo=render&logoColor=white)](https://billion-user-academy.onrender.com/)
+---
 # 🚀 Featured Projects:
 
 ### 🩺 [CareSync – Healthcare Management System](https://github.com/vikrant48/CareSync)
